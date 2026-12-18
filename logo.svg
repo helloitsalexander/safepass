@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101935"/>
+      <stop offset="1" stop-color="#241c5c"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#34e0c4"/>
+      <stop offset="0.55" stop-color="#3aa6e8"/>
+      <stop offset="1" stop-color="#6d5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0" stop-color="#34e0c4" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#34e0c4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="114" fill="url(#bg)"/>
+  <circle cx="256" cy="236" r="230" fill="url(#glow)"/>
+  <!-- shield -->
+  <path d="M256 70 L404 124 Q412 127 412 136 V240 C412 338 348 410 256 446 C164 410 100 338 100 240 V136 Q100 127 108 124 Z" fill="url(#shield)"/>
+  <!-- light facet on the left half -->
+  <path d="M256 70 L108 124 Q100 127 100 136 V240 C100 338 164 410 256 446 Z" fill="#ffffff" opacity="0.13"/>
+  <!-- keyhole -->
+  <circle cx="256" cy="214" r="50" fill="#101935"/>
+  <path d="M232 244 H280 L294 340 Q295 350 285 350 H227 Q217 350 218 340 Z" fill="#101935"/>
+  <!-- three "masked password" dots inside the keyhole slot -->
+  <circle cx="256" cy="214" r="15" fill="#34e0c4"/>
+  <circle cx="240" cy="312" r="7" fill="#ffffff" opacity="0.9"/>
+  <circle cx="256" cy="312" r="7" fill="#ffffff" opacity="0.9"/>
+  <circle cx="272" cy="312" r="7" fill="#ffffff" opacity="0.9"/>
+</svg>
